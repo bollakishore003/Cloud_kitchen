@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://github.com/kishorebolla003-create/Cloud_kitchen",
+  "homepage": "https://github.com/bollakishore003/Cloud_kitchen",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
