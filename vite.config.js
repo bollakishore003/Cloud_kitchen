@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/kgvgn/',  // ← Must match your GitHub repo name
+  base: '/Cloud_kitchen/',  // ← Must match your GitHub repo name
 })
